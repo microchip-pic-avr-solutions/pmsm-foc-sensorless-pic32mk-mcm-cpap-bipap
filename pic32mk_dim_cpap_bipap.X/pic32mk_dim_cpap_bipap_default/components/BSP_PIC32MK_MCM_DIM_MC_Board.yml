@@ -1,0 +1,42 @@
+configVersion: 1.0.0
+componentName: BSP_PIC32MK_MCM_DIM_MC_Board
+coreVersion: 5.8.3
+device: PIC32MK1024MCM100
+library: []
+dependency:
+- dependencyPackage: class com.microchip.mcc.harmony.HarmonyModule
+  name: BSP_PIC32MK_MCM_DIM_MC_Board
+  type: module
+  version: ''
+- dependencyPackage: ''
+  name: bsp
+  type: package
+  version: v3.24.0
+customDataClassName: com.microchip.utils_mh3.utils.persistence.CustomModuleData
+data:
+  attachments: {}
+  elementPosition:
+    attributes:
+      id: __ROOTVIEW
+    children:
+    - children:
+      - attributes:
+          id: BSP_PIC32MK_MCM_DIM_MC_Board
+          x: '350'
+          y: '160'
+        type: ElementPosition
+      type: ElementPositions
+    type: ComponentGraph
+  symbols:
+    BSP_BOARD_SEL:
+      attributes:
+        id: BSP_BOARD_SEL
+      children:
+      - children:
+        - attributes:
+            id: BSP_PIC32MK_MCM_DIM_MC_Board
+            value: MCLV-48V-300W
+          type: Dynamic
+        type: Values
+      type: Combo
+  userData: {}

@@ -1,0 +1,1467 @@
+configVersion: 1.0.0
+componentName: pmsm_foc
+coreVersion: 5.8.3
+device: PIC32MK1024MCM100
+library: []
+dependency:
+- dependencyPackage: class com.microchip.mcc.harmony.HarmonyModule
+  name: pmsm_foc
+  type: module
+  version: ''
+- dependencyPackage: ''
+  name: motor_control
+  type: package
+  version: v3.11.0
+customDataClassName: com.microchip.utils_mh3.utils.persistence.CustomModuleData
+data:
+  attachments:
+    children:
+    - children:
+      - attributes:
+          id: pmsmfoc_ADC
+        children:
+        - children:
+          - attributes:
+              targetAttachmentID: ADCHS_ADC
+              targetComponentID: adchs
+            type: TargetAttachment
+          type: TargetAttachments
+        type: MultiCapability
+      - attributes:
+          id: pmsmfoc_PWM
+        children:
+        - children:
+          - attributes:
+              id: targetComponentID
+            children:
+            - type: Value
+              value: mcpwm
+            type: String
+          - attributes:
+              id: targetAttachmentID
+            children:
+            - type: Value
+              value: MCPWM_PWM
+            type: String
+          type: Attributes
+        type: DirectDependency
+      - attributes:
+          id: pmsmfoc_X2CSCOPE
+        children:
+        - children:
+          - attributes:
+              id: targetComponentID
+            children:
+            - type: Value
+              value: X2Cscope
+            type: String
+          - attributes:
+              id: targetAttachmentID
+            children:
+            - type: Value
+              value: X2Cscope_Scope
+            type: String
+          type: Attributes
+        type: DirectDependency
+      type: Attachments
+    type: pmsm_foc
+  elementPosition:
+    attributes:
+      id: __ROOTVIEW
+    children:
+    - children:
+      - attributes:
+          id: pmsm_foc
+          x: '640'
+          y: '20'
+        type: ElementPosition
+      type: ElementPositions
+    type: ComponentGraph
+  symbols:
+    MCPMSMFOC_ADC_IP:
+      attributes:
+        id: MCPMSMFOC_ADC_IP
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: ADCHS_02508
+          type: Dynamic
+        type: Values
+      type: String
+    MCPMSMFOC_ADC_TO_VOLTS_FACTORT:
+      attributes:
+        id: MCPMSMFOC_ADC_TO_VOLTS_FACTORT
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: '0.018534798'
+          type: Dynamic
+        type: Values
+      type: Float
+    MCPMSMFOC_ANALOG_FRONT_END_IA_GAIN:
+      attributes:
+        id: MCPMSMFOC_ANALOG_FRONT_END_IA_GAIN
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: '25.0'
+          type: Dynamic
+        type: Values
+      type: Float
+    MCPMSMFOC_ANALOG_FRONT_END_IA_OFFSET:
+      attributes:
+        id: MCPMSMFOC_ANALOG_FRONT_END_IA_OFFSET
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: '1.65'
+          type: Dynamic
+        type: Values
+      type: Float
+    MCPMSMFOC_ANALOG_FRONT_END_IA_SHUNT:
+      attributes:
+        id: MCPMSMFOC_ANALOG_FRONT_END_IA_SHUNT
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: '0.003'
+          type: Dynamic
+        type: Values
+      type: Float
+    MCPMSMFOC_ANALOG_FRONT_END_IB_GAIN:
+      attributes:
+        id: MCPMSMFOC_ANALOG_FRONT_END_IB_GAIN
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: '25.0'
+          type: Dynamic
+        type: Values
+      type: Float
+    MCPMSMFOC_ANALOG_FRONT_END_IB_OFFSET:
+      attributes:
+        id: MCPMSMFOC_ANALOG_FRONT_END_IB_OFFSET
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: '1.65'
+          type: Dynamic
+        type: Values
+      type: Float
+    MCPMSMFOC_ANALOG_FRONT_END_IB_SHUNT:
+      attributes:
+        id: MCPMSMFOC_ANALOG_FRONT_END_IB_SHUNT
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: '0.003'
+          type: Dynamic
+        type: Values
+      type: Float
+    MCPMSMFOC_ANALOG_FRONT_END_VDC_BOTTOM_RES:
+      attributes:
+        id: MCPMSMFOC_ANALOG_FRONT_END_VDC_BOTTOM_RES
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: '3.0'
+          type: Dynamic
+        type: Values
+      type: Float
+    MCPMSMFOC_ANALOG_FRONT_END_VDC_TOP_RES:
+      attributes:
+        id: MCPMSMFOC_ANALOG_FRONT_END_VDC_TOP_RES
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: '66.0'
+          type: Dynamic
+        type: Values
+      type: Float
+    MCPMSMFOC_BEMF_ANGLE_TRACK_F0:
+      attributes:
+        id: MCPMSMFOC_BEMF_ANGLE_TRACK_F0
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: '52.5'
+          type: Dynamic
+        type: Values
+      type: Float
+    MCPMSMFOC_BEMF_CONST:
+      attributes:
+        id: MCPMSMFOC_BEMF_CONST
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: '0.39'
+          type: Dynamic
+        type: Values
+      type: Float
+    MCPMSMFOC_BEMF_KEPS:
+      attributes:
+        id: MCPMSMFOC_BEMF_KEPS
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: '1.0'
+          type: Dynamic
+        type: Values
+      type: Float
+    MCPMSMFOC_BOARD_SEL:
+      attributes:
+        id: MCPMSMFOC_BOARD_SEL
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: '0'
+          type: Dynamic
+        - attributes:
+            value: '1'
+          type: User
+        type: Values
+      type: KeyValueSet
+    MCPMSMFOC_BSP_ID:
+      attributes:
+        id: MCPMSMFOC_BSP_ID
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: BSP_PIC32MK_MCM_DIM_MC_Board
+          type: Dynamic
+        type: Values
+      type: String
+    MCPMSMFOC_BUS_VOLTAGE_VDC_CHANNEL:
+      attributes:
+        id: MCPMSMFOC_BUS_VOLTAGE_VDC_CHANNEL
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: '13'
+          type: Dynamic
+        type: Values
+      type: Combo
+    MCPMSMFOC_BUS_VOLTAGE_VDC_OLD_CHANNEL:
+      attributes:
+        id: MCPMSMFOC_BUS_VOLTAGE_VDC_OLD_CHANNEL
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: '13'
+          type: Dynamic
+        type: Values
+      type: String
+    MCPMSMFOC_BUS_VOLTAGE_VDC_OLD_UNIT:
+      attributes:
+        id: MCPMSMFOC_BUS_VOLTAGE_VDC_OLD_UNIT
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: ADC7
+          type: Dynamic
+        type: Values
+      type: String
+    MCPMSMFOC_BUS_VOLTAGE_VDC_PAD:
+      attributes:
+        id: MCPMSMFOC_BUS_VOLTAGE_VDC_PAD
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: '** Select **'
+          type: Dynamic
+        type: Values
+      type: Combo
+    MCPMSMFOC_BUS_VOLTAGE_VDC_UNIT:
+      attributes:
+        id: MCPMSMFOC_BUS_VOLTAGE_VDC_UNIT
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: ADC7
+          type: Dynamic
+        type: Values
+      type: Combo
+    MCPMSMFOC_BUTTONS_AVAILABLE:
+      attributes:
+        id: MCPMSMFOC_BUTTONS_AVAILABLE
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: '2'
+          type: Dynamic
+        type: Values
+      type: Integer
+    MCPMSMFOC_BUTTON_0_INDEX:
+      attributes:
+        id: MCPMSMFOC_BUTTON_0_INDEX
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: '0'
+          type: Dynamic
+        type: Values
+      type: Integer
+    MCPMSMFOC_BUTTON_0_NAME:
+      attributes:
+        id: MCPMSMFOC_BUTTON_0_NAME
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: BUTTON_02
+          type: Dynamic
+        type: Values
+      type: String
+    MCPMSMFOC_BUTTON_0_NUMBER:
+      attributes:
+        id: MCPMSMFOC_BUTTON_0_NUMBER
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: RD2
+          type: Dynamic
+        type: Values
+      type: Combo
+    MCPMSMFOC_BUTTON_0_OLD_NUMBER:
+      attributes:
+        id: MCPMSMFOC_BUTTON_0_OLD_NUMBER
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: RD2
+          type: Dynamic
+        type: Values
+      type: String
+    MCPMSMFOC_BUTTON_0_TYPE:
+      attributes:
+        id: MCPMSMFOC_BUTTON_0_TYPE
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: Physical
+          type: Dynamic
+        type: Values
+      type: Combo
+    MCPMSMFOC_BUTTON_1_INDEX:
+      attributes:
+        id: MCPMSMFOC_BUTTON_1_INDEX
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: '1'
+          type: Dynamic
+        type: Values
+      type: Integer
+    MCPMSMFOC_BUTTON_1_NAME:
+      attributes:
+        id: MCPMSMFOC_BUTTON_1_NAME
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: BUTTON_01
+          type: Dynamic
+        type: Values
+      type: String
+    MCPMSMFOC_BUTTON_1_NUMBER:
+      attributes:
+        id: MCPMSMFOC_BUTTON_1_NUMBER
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: RD15
+          type: Dynamic
+        type: Values
+      type: Combo
+    MCPMSMFOC_BUTTON_1_OLD_NUMBER:
+      attributes:
+        id: MCPMSMFOC_BUTTON_1_OLD_NUMBER
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: RD15
+          type: Dynamic
+        type: Values
+      type: String
+    MCPMSMFOC_BUTTON_1_TYPE:
+      attributes:
+        id: MCPMSMFOC_BUTTON_1_TYPE
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: Physical
+          type: Dynamic
+        type: Values
+      type: Combo
+    MCPMSMFOC_CURRENT_SCALING_FACTORT:
+      attributes:
+        id: MCPMSMFOC_CURRENT_SCALING_FACTORT
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: '0.0107421875'
+          type: Dynamic
+        type: Values
+      type: Float
+    MCPMSMFOC_DATA_MONITOR_ENABLE:
+      attributes:
+        id: MCPMSMFOC_DATA_MONITOR_ENABLE
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: 'true'
+          type: Dynamic
+        type: Values
+      type: Boolean
+    MCPMSMFOC_DATA_MONITOR_OLD_RECEIVE_PAD:
+      attributes:
+        id: MCPMSMFOC_DATA_MONITOR_OLD_RECEIVE_PAD
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: '** Select **'
+          type: Dynamic
+        type: Values
+      type: String
+    MCPMSMFOC_DATA_MONITOR_OLD_TRANSMIT_PAD:
+      attributes:
+        id: MCPMSMFOC_DATA_MONITOR_OLD_TRANSMIT_PAD
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: '** Select **'
+          type: Dynamic
+        type: Values
+      type: String
+    MCPMSMFOC_DATA_MONITOR_PERIPHERAL:
+      attributes:
+        id: MCPMSMFOC_DATA_MONITOR_PERIPHERAL
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: UART1
+          type: Dynamic
+        type: Values
+      type: Combo
+    MCPMSMFOC_DATA_MONITOR_PROTOCOL:
+      attributes:
+        id: MCPMSMFOC_DATA_MONITOR_PROTOCOL
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: X2Cscope
+          type: Dynamic
+        type: Values
+      type: Combo
+    MCPMSMFOC_DATA_MONITOR_RECEIVE_PAD:
+      attributes:
+        id: MCPMSMFOC_DATA_MONITOR_RECEIVE_PAD
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: '** Select **'
+          type: Dynamic
+        type: Values
+      type: Combo
+    MCPMSMFOC_DATA_MONITOR_TRANSMIT_PAD:
+      attributes:
+        id: MCPMSMFOC_DATA_MONITOR_TRANSMIT_PAD
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: '** Select **'
+          type: Dynamic
+        type: Values
+      type: Combo
+    MCPMSMFOC_DC_BUS_RATIO:
+      attributes:
+        id: MCPMSMFOC_DC_BUS_RATIO
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: '0.04347826'
+          type: Dynamic
+        type: Values
+      type: Float
+    MCPMSMFOC_ENCODER_OLD_QEA_PAD:
+      attributes:
+        id: MCPMSMFOC_ENCODER_OLD_QEA_PAD
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: RC7
+          type: Dynamic
+        type: Values
+      type: String
+    MCPMSMFOC_ENCODER_OLD_QEB_PAD:
+      attributes:
+        id: MCPMSMFOC_ENCODER_OLD_QEB_PAD
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: RA8
+          type: Dynamic
+        type: Values
+      type: String
+    MCPMSMFOC_ENCODER_PERIPHERAL:
+      attributes:
+        id: MCPMSMFOC_ENCODER_PERIPHERAL
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: QEI1
+          type: Dynamic
+        type: Values
+      type: Combo
+    MCPMSMFOC_ENCODER_PERIPHERAL_ID:
+      attributes:
+        id: MCPMSMFOC_ENCODER_PERIPHERAL_ID
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: qei1
+          type: Dynamic
+        type: Values
+      type: String
+    MCPMSMFOC_ENCODER_QDEC_PULSE_PER_EREV:
+      attributes:
+        id: MCPMSMFOC_ENCODER_QDEC_PULSE_PER_EREV
+      children:
+      - children:
+        - attributes:
+            id: pmsm_motor
+            value: '0'
+          type: Dynamic
+        type: Values
+      type: Integer
+    MCPMSMFOC_ENCODER_QEA_PAD:
+      attributes:
+        id: MCPMSMFOC_ENCODER_QEA_PAD
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: RC7
+          type: Dynamic
+        type: Values
+      type: Combo
+    MCPMSMFOC_ENCODER_QEB_PAD:
+      attributes:
+        id: MCPMSMFOC_ENCODER_QEB_PAD
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: RA8
+          type: Dynamic
+        type: Values
+      type: Combo
+    MCPMSMFOC_EVSYS_IP:
+      attributes:
+        id: MCPMSMFOC_EVSYS_IP
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: _
+          type: Dynamic
+        type: Values
+      type: String
+    MCPMSMFOC_FOC_X2C_ENABLE:
+      attributes:
+        id: MCPMSMFOC_FOC_X2C_ENABLE
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: 'false'
+          type: Dynamic
+        type: Values
+      type: Boolean
+    MCPMSMFOC_FOC_X2C_ID:
+      attributes:
+        id: MCPMSMFOC_FOC_X2C_ID
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: X2Cscope
+          type: Dynamic
+        type: Values
+      type: String
+    MCPMSMFOC_FRICTION_TORQUE:
+      attributes:
+        id: MCPMSMFOC_FRICTION_TORQUE
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: '1.5E-6'
+          type: Dynamic
+        type: Values
+      type: Float
+    MCPMSMFOC_ID_PID_KI:
+      attributes:
+        id: MCPMSMFOC_ID_PID_KI
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: '67.2'
+          type: Dynamic
+        type: Values
+      type: Float
+    MCPMSMFOC_ID_PID_KP:
+      attributes:
+        id: MCPMSMFOC_ID_PID_KP
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: '0.013125'
+          type: Dynamic
+        type: Values
+      type: Float
+    MCPMSMFOC_IQ_PID_KI:
+      attributes:
+        id: MCPMSMFOC_IQ_PID_KI
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: '67.2'
+          type: Dynamic
+        type: Values
+      type: Float
+    MCPMSMFOC_IQ_PID_KP:
+      attributes:
+        id: MCPMSMFOC_IQ_PID_KP
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: '0.013125'
+          type: Dynamic
+        type: Values
+      type: Float
+    MCPMSMFOC_LD:
+      attributes:
+        id: MCPMSMFOC_LD
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: '1.3E-4'
+          type: Dynamic
+        type: Values
+      type: Float
+    MCPMSMFOC_LEDS_AVAILABLE:
+      attributes:
+        id: MCPMSMFOC_LEDS_AVAILABLE
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: '2'
+          type: Dynamic
+        type: Values
+      type: Integer
+    MCPMSMFOC_LED_0_INDEX:
+      attributes:
+        id: MCPMSMFOC_LED_0_INDEX
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: '0'
+          type: Dynamic
+        type: Values
+      type: Integer
+    MCPMSMFOC_LED_0_NAME:
+      attributes:
+        id: MCPMSMFOC_LED_0_NAME
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: LED_01
+          type: Dynamic
+        type: Values
+      type: String
+    MCPMSMFOC_LED_0_NUMBER:
+      attributes:
+        id: MCPMSMFOC_LED_0_NUMBER
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: RG0
+          type: Dynamic
+        type: Values
+      type: Combo
+    MCPMSMFOC_LED_0_OLD_NUMBER:
+      attributes:
+        id: MCPMSMFOC_LED_0_OLD_NUMBER
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: RG0
+          type: Dynamic
+        type: Values
+      type: String
+    MCPMSMFOC_LED_0_TYPE:
+      attributes:
+        id: MCPMSMFOC_LED_0_TYPE
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: Physical
+          type: Dynamic
+        type: Values
+      type: Combo
+    MCPMSMFOC_LED_1_INDEX:
+      attributes:
+        id: MCPMSMFOC_LED_1_INDEX
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: '1'
+          type: Dynamic
+        type: Values
+      type: Integer
+    MCPMSMFOC_LED_1_NAME:
+      attributes:
+        id: MCPMSMFOC_LED_1_NAME
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: LED_02
+          type: Dynamic
+        type: Values
+      type: String
+    MCPMSMFOC_LED_1_NUMBER:
+      attributes:
+        id: MCPMSMFOC_LED_1_NUMBER
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: RG1
+          type: Dynamic
+        type: Values
+      type: Combo
+    MCPMSMFOC_LED_1_OLD_NUMBER:
+      attributes:
+        id: MCPMSMFOC_LED_1_OLD_NUMBER
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: RG1
+          type: Dynamic
+        type: Values
+      type: String
+    MCPMSMFOC_LED_1_TYPE:
+      attributes:
+        id: MCPMSMFOC_LED_1_TYPE
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: Physical
+          type: Dynamic
+        type: Values
+      type: Combo
+    MCPMSMFOC_LQ:
+      attributes:
+        id: MCPMSMFOC_LQ
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: '1.2E-4'
+          type: Dynamic
+        type: Values
+      type: Float
+    MCPMSMFOC_MAX_MOTOR_CURRENT:
+      attributes:
+        id: MCPMSMFOC_MAX_MOTOR_CURRENT
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: '3.8'
+          type: Dynamic
+        type: Values
+      type: Float
+    MCPMSMFOC_MAX_SPEED:
+      attributes:
+        id: MCPMSMFOC_MAX_SPEED
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: '35000.0'
+          type: Dynamic
+        type: Values
+      type: Float
+    MCPMSMFOC_MOTOR_CONNECTION:
+      attributes:
+        id: MCPMSMFOC_MOTOR_CONNECTION
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: '0'
+          type: Dynamic
+        type: Values
+      type: KeyValueSet
+    MCPMSMFOC_MOTOR_SEL:
+      attributes:
+        id: MCPMSMFOC_MOTOR_SEL
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: Custom
+          type: Dynamic
+        type: Values
+      type: String
+    MCPMSMFOC_OLD_PWM_AH_PAD:
+      attributes:
+        id: MCPMSMFOC_OLD_PWM_AH_PAD
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: RB14
+          type: Dynamic
+        type: Values
+      type: String
+    MCPMSMFOC_OLD_PWM_AL_PAD:
+      attributes:
+        id: MCPMSMFOC_OLD_PWM_AL_PAD
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: RB15
+          type: Dynamic
+        type: Values
+      type: String
+    MCPMSMFOC_OLD_PWM_BH_PAD:
+      attributes:
+        id: MCPMSMFOC_OLD_PWM_BH_PAD
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: RB12
+          type: Dynamic
+        type: Values
+      type: String
+    MCPMSMFOC_OLD_PWM_BL_PAD:
+      attributes:
+        id: MCPMSMFOC_OLD_PWM_BL_PAD
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: RB13
+          type: Dynamic
+        type: Values
+      type: String
+    MCPMSMFOC_OLD_PWM_CH_PAD:
+      attributes:
+        id: MCPMSMFOC_OLD_PWM_CH_PAD
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: RB10
+          type: Dynamic
+        type: Values
+      type: String
+    MCPMSMFOC_OLD_PWM_CL_PAD:
+      attributes:
+        id: MCPMSMFOC_OLD_PWM_CL_PAD
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: RB11
+          type: Dynamic
+        type: Values
+      type: String
+    MCPMSMFOC_OPEN_LOOP_END_SPEED:
+      attributes:
+        id: MCPMSMFOC_OPEN_LOOP_END_SPEED
+      children:
+      - children:
+        - attributes:
+            value: '4000.0'
+          type: User
+        type: Values
+      type: Float
+    MCPMSMFOC_OPEN_LOOP_RAMP_TIME:
+      attributes:
+        id: MCPMSMFOC_OPEN_LOOP_RAMP_TIME
+      children:
+      - children:
+        - attributes:
+            value: '1.0'
+          type: User
+        type: Values
+      type: Float
+    MCPMSMFOC_OPEN_LOOP_STAB_TIME:
+      attributes:
+        id: MCPMSMFOC_OPEN_LOOP_STAB_TIME
+      children:
+      - children:
+        - attributes:
+            value: '1.0'
+          type: User
+        type: Values
+      type: Float
+    MCPMSMFOC_PHASE_CURRENT_IA_CHANNEL:
+      attributes:
+        id: MCPMSMFOC_PHASE_CURRENT_IA_CHANNEL
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: '0'
+          type: Dynamic
+        type: Values
+      type: Combo
+    MCPMSMFOC_PHASE_CURRENT_IA_OLD_CHANNEL:
+      attributes:
+        id: MCPMSMFOC_PHASE_CURRENT_IA_OLD_CHANNEL
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: '0'
+          type: Dynamic
+        type: Values
+      type: String
+    MCPMSMFOC_PHASE_CURRENT_IA_OLD_UNIT:
+      attributes:
+        id: MCPMSMFOC_PHASE_CURRENT_IA_OLD_UNIT
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: ADC0
+          type: Dynamic
+        type: Values
+      type: String
+    MCPMSMFOC_PHASE_CURRENT_IA_PAD:
+      attributes:
+        id: MCPMSMFOC_PHASE_CURRENT_IA_PAD
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: '** Select **'
+          type: Dynamic
+        type: Values
+      type: Combo
+    MCPMSMFOC_PHASE_CURRENT_IA_UNIT:
+      attributes:
+        id: MCPMSMFOC_PHASE_CURRENT_IA_UNIT
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: ADC0
+          type: Dynamic
+        type: Values
+      type: Combo
+    MCPMSMFOC_PHASE_CURRENT_IB_CHANNEL:
+      attributes:
+        id: MCPMSMFOC_PHASE_CURRENT_IB_CHANNEL
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: '3'
+          type: Dynamic
+        type: Values
+      type: Combo
+    MCPMSMFOC_PHASE_CURRENT_IB_OLD_CHANNEL:
+      attributes:
+        id: MCPMSMFOC_PHASE_CURRENT_IB_OLD_CHANNEL
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: '3'
+          type: Dynamic
+        type: Values
+      type: String
+    MCPMSMFOC_PHASE_CURRENT_IB_OLD_UNIT:
+      attributes:
+        id: MCPMSMFOC_PHASE_CURRENT_IB_OLD_UNIT
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: ADC3
+          type: Dynamic
+        type: Values
+      type: String
+    MCPMSMFOC_PHASE_CURRENT_IB_PAD:
+      attributes:
+        id: MCPMSMFOC_PHASE_CURRENT_IB_PAD
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: '** Select **'
+          type: Dynamic
+        type: Values
+      type: Combo
+    MCPMSMFOC_PHASE_CURRENT_IB_UNIT:
+      attributes:
+        id: MCPMSMFOC_PHASE_CURRENT_IB_UNIT
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: ADC3
+          type: Dynamic
+        type: Values
+      type: Combo
+    MCPMSMFOC_POLE_PAIRS:
+      attributes:
+        id: MCPMSMFOC_POLE_PAIRS
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: '1.0'
+          type: Dynamic
+        type: Values
+      type: Float
+    MCPMSMFOC_POSITION_CALC_ALGORITHM:
+      attributes:
+        id: MCPMSMFOC_POSITION_CALC_ALGORITHM
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: '0'
+          type: Dynamic
+        - attributes:
+            value: '0'
+          type: User
+        type: Values
+      type: KeyValueSet
+    MCPMSMFOC_POTENTIOMETER_VPOT_CHANNEL:
+      attributes:
+        id: MCPMSMFOC_POTENTIOMETER_VPOT_CHANNEL
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: '16'
+          type: Dynamic
+        type: Values
+      type: Combo
+    MCPMSMFOC_POTENTIOMETER_VPOT_OLD_CHANNEL:
+      attributes:
+        id: MCPMSMFOC_POTENTIOMETER_VPOT_OLD_CHANNEL
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: '16'
+          type: Dynamic
+        type: Values
+      type: String
+    MCPMSMFOC_POTENTIOMETER_VPOT_OLD_UNIT:
+      attributes:
+        id: MCPMSMFOC_POTENTIOMETER_VPOT_OLD_UNIT
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: ADC7
+          type: Dynamic
+        type: Values
+      type: String
+    MCPMSMFOC_POTENTIOMETER_VPOT_PAD:
+      attributes:
+        id: MCPMSMFOC_POTENTIOMETER_VPOT_PAD
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: '** Select **'
+          type: Dynamic
+        type: Values
+      type: Combo
+    MCPMSMFOC_POTENTIOMETER_VPOT_UNIT:
+      attributes:
+        id: MCPMSMFOC_POTENTIOMETER_VPOT_UNIT
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: ADC7
+          type: Dynamic
+        type: Values
+      type: Combo
+    MCPMSMFOC_PWM_AH_PAD:
+      attributes:
+        id: MCPMSMFOC_PWM_AH_PAD
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: RB14
+          type: Dynamic
+        type: Values
+      type: Combo
+    MCPMSMFOC_PWM_AL_PAD:
+      attributes:
+        id: MCPMSMFOC_PWM_AL_PAD
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: RB15
+          type: Dynamic
+        type: Values
+      type: Combo
+    MCPMSMFOC_PWM_A_CHANNEL:
+      attributes:
+        id: MCPMSMFOC_PWM_A_CHANNEL
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: '1'
+          type: Dynamic
+        type: Values
+      type: Combo
+    MCPMSMFOC_PWM_BH_PAD:
+      attributes:
+        id: MCPMSMFOC_PWM_BH_PAD
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: RB12
+          type: Dynamic
+        type: Values
+      type: Combo
+    MCPMSMFOC_PWM_BL_PAD:
+      attributes:
+        id: MCPMSMFOC_PWM_BL_PAD
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: RB13
+          type: Dynamic
+        type: Values
+      type: Combo
+    MCPMSMFOC_PWM_B_CHANNEL:
+      attributes:
+        id: MCPMSMFOC_PWM_B_CHANNEL
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: '2'
+          type: Dynamic
+        type: Values
+      type: Combo
+    MCPMSMFOC_PWM_CH_PAD:
+      attributes:
+        id: MCPMSMFOC_PWM_CH_PAD
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: RB10
+          type: Dynamic
+        type: Values
+      type: Combo
+    MCPMSMFOC_PWM_CL_PAD:
+      attributes:
+        id: MCPMSMFOC_PWM_CL_PAD
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: RB11
+          type: Dynamic
+        type: Values
+      type: Combo
+    MCPMSMFOC_PWM_C_CHANNEL:
+      attributes:
+        id: MCPMSMFOC_PWM_C_CHANNEL
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: '3'
+          type: Dynamic
+        type: Values
+      type: Combo
+    MCPMSMFOC_PWM_FAULT_SOURCE:
+      attributes:
+        id: MCPMSMFOC_PWM_FAULT_SOURCE
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: FLT2
+          type: Dynamic
+        type: Values
+      type: Combo
+    MCPMSMFOC_PWM_INSTANCE:
+      attributes:
+        id: MCPMSMFOC_PWM_INSTANCE
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: MCPWM
+          type: Dynamic
+        type: Values
+      type: Combo
+    MCPMSMFOC_PWM_IP:
+      attributes:
+        id: MCPMSMFOC_PWM_IP
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: MCPWM_01477
+          type: Dynamic
+        type: Values
+      type: String
+    MCPMSMFOC_PWM_PERIPHERAL_ID:
+      attributes:
+        id: MCPMSMFOC_PWM_PERIPHERAL_ID
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: mcpwm
+          type: Dynamic
+        type: Values
+      type: String
+    MCPMSMFOC_QEI_IP:
+      attributes:
+        id: MCPMSMFOC_QEI_IP
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: QEI_01494
+          type: Dynamic
+        type: Values
+      type: String
+    MCPMSMFOC_R:
+      attributes:
+        id: MCPMSMFOC_R
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: '0.64'
+          type: Dynamic
+        type: Values
+      type: Float
+    MCPMSMFOC_RAMP_PROFILER_MAX_SPEED:
+      attributes:
+        id: MCPMSMFOC_RAMP_PROFILER_MAX_SPEED
+      children:
+      - children:
+        - attributes:
+            value: '3000.0'
+          type: User
+        type: Values
+      type: Float
+    MCPMSMFOC_RATED_SPEED:
+      attributes:
+        id: MCPMSMFOC_RATED_SPEED
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: '31500.0'
+          type: Dynamic
+        type: Values
+      type: Float
+    MCPMSMFOC_RATED_VOLTAGE:
+      attributes:
+        id: MCPMSMFOC_RATED_VOLTAGE
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: '24.0'
+          type: Dynamic
+        type: Values
+      type: Float
+    MCPMSMFOC_ROTOR_INERTIA:
+      attributes:
+        id: MCPMSMFOC_ROTOR_INERTIA
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: '8.0E-7'
+          type: Dynamic
+        type: Values
+      type: Float
+    MCPMSMFOC_STARTUP_CURRENT:
+      attributes:
+        id: MCPMSMFOC_STARTUP_CURRENT
+      children:
+      - children:
+        - attributes:
+            value: '0.5'
+          type: User
+        type: Values
+      type: Float
+    MCPMSMFOC_STARTUP_TIME:
+      attributes:
+        id: MCPMSMFOC_STARTUP_TIME
+      children:
+      - children:
+        - attributes:
+            value: '1.0'
+          type: User
+        type: Values
+      type: Float
+    MCPMSMFOC_USED_PIN_LIST:
+      attributes:
+        id: MCPMSMFOC_USED_PIN_LIST
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: RG1
+          type: Dynamic
+        type: Values
+      type: Combo
+    MCPMSMFOC_VISCOUS_DAMPING:
+      attributes:
+        id: MCPMSMFOC_VISCOUS_DAMPING
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: '1.4E-45'
+          type: Dynamic
+        type: Values
+      type: Float
+    MCPMSMFOC_VOLTAGE_MAGNITUDE:
+      attributes:
+        id: MCPMSMFOC_VOLTAGE_MAGNITUDE
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: '24.0'
+          type: Dynamic
+        type: Values
+      type: Float
+    MCPMSMFOC_VOLTAGE_SCALING_FACTORT:
+      attributes:
+        id: MCPMSMFOC_VOLTAGE_SCALING_FACTORT
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: '0.04347826'
+          type: Dynamic
+        type: Values
+      type: Float
+    MCPMSMFOC_X2CSCOPE:
+      attributes:
+        id: MCPMSMFOC_X2CSCOPE
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: X2Cscope
+          type: Dynamic
+        type: Values
+      type: String
+    MCPMSMFOC_ZSMT_HYB_ANGLE_TRACK_F0:
+      attributes:
+        id: MCPMSMFOC_ZSMT_HYB_ANGLE_TRACK_F0
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: '105.0'
+          type: Dynamic
+        type: Values
+      type: Float
+    MCPMSMFOC_ZSMT_HYB_HFI_KEPS:
+      attributes:
+        id: MCPMSMFOC_ZSMT_HYB_HFI_KEPS
+      children:
+      - children:
+        - attributes:
+            id: pmsm_foc
+            value: '1.9230769'
+          type: Dynamic
+        type: Values
+      type: Float
+  userData: {}

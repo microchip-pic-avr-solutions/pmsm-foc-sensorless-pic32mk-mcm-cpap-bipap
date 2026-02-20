@@ -1,0 +1,288 @@
+configVersion: 1.0.0
+componentName: pmsm_motor
+coreVersion: 5.8.3
+device: PIC32MK1024MCM100
+library: []
+dependency:
+- dependencyPackage: class com.microchip.mcc.harmony.HarmonyModule
+  name: pmsm_motor
+  type: module
+  version: ''
+- dependencyPackage: ''
+  name: motor_control
+  type: package
+  version: v3.11.0
+customDataClassName: com.microchip.utils_mh3.utils.persistence.CustomModuleData
+data:
+  attachments: {}
+  elementPosition:
+    attributes:
+      id: __ROOTVIEW
+    children:
+    - children:
+      - attributes:
+          id: pmsm_motor
+          x: '340'
+          y: '20'
+        type: ElementPosition
+      type: ElementPositions
+    type: ComponentGraph
+  symbols:
+    MCPMSMFOC_BEMF_CONST:
+      attributes:
+        id: MCPMSMFOC_BEMF_CONST
+      children:
+      - children:
+        - attributes:
+            id: pmsm_motor
+            value: '0.0'
+          type: Dynamic
+        - attributes:
+            value: '0.39'
+          type: User
+        type: Values
+      type: Float
+    MCPMSMFOC_CUSTOM_MOTOR_PARAMS:
+      attributes:
+        id: MCPMSMFOC_CUSTOM_MOTOR_PARAMS
+      children:
+      - children:
+        - attributes:
+            id: pmsm_motor
+            value: '{''CPAP'': {''meta_data'': {''microchip_name'': ''CPAP'', ''manufacturer_part_no'':
+              '''', ''manufacturer_name'': '''', ''manufacturer_motor_name'': ''CPAP''},
+              ''parameters'': {''electrical_parameters'': {''Lq'': 0.0002410000015515834,
+              ''L'': 0.0002519999979995191, ''R'': 1.2799999713897705, ''Ld'': 0.0002629999944474548,
+              ''Ke'': 0.39899998903274536}, ''name_plate_parameters'': {''connection_type'':
+              ''STAR'', ''pole_pairs'': 1.0, ''velocity'': {''nominal'': 31500.0,
+              ''maximum'': 31500.0}, ''current'': {''maximum'': {''continuous'': 3.799999952316284}}},
+              ''mechanical_parameters'': {''Tfr'': 1.500000053056283e-06, ''B'': 1.401298464324817e-45,
+              ''J'': 8.000000093488779e-07}, ''sensor_parameters'': {''incremental_encoder'':
+              {''pulse_per_rev'': 0, ''index_pulse_present'': False}}}}}'
+          type: Dynamic
+        type: Values
+      type: String
+    MCPMSMFOC_FRICTION_TORQUE:
+      attributes:
+        id: MCPMSMFOC_FRICTION_TORQUE
+      children:
+      - children:
+        - attributes:
+            id: pmsm_motor
+            value: '0.0'
+          type: Dynamic
+        - attributes:
+            value: '1.5E-6'
+          type: User
+        type: Values
+      type: Float
+    MCPMSMFOC_LD:
+      attributes:
+        id: MCPMSMFOC_LD
+      children:
+      - children:
+        - attributes:
+            id: pmsm_motor
+            value: '0.0'
+          type: Dynamic
+        - attributes:
+            value: '1.3E-4'
+          type: User
+        type: Values
+      type: Float
+    MCPMSMFOC_LQ:
+      attributes:
+        id: MCPMSMFOC_LQ
+      children:
+      - children:
+        - attributes:
+            id: pmsm_motor
+            value: '0.0'
+          type: Dynamic
+        - attributes:
+            value: '1.2E-4'
+          type: User
+        type: Values
+      type: Float
+    MCPMSMFOC_MAX_MOTOR_CURRENT:
+      attributes:
+        id: MCPMSMFOC_MAX_MOTOR_CURRENT
+      children:
+      - children:
+        - attributes:
+            id: pmsm_motor
+            value: '0.0'
+          type: Dynamic
+        - attributes:
+            value: '3.8'
+          type: User
+        type: Values
+      type: Float
+    MCPMSMFOC_MAX_SPEED:
+      attributes:
+        id: MCPMSMFOC_MAX_SPEED
+      children:
+      - children:
+        - attributes:
+            id: pmsm_motor
+            value: '0.0'
+          type: Dynamic
+        - attributes:
+            value: '35000.0'
+          type: User
+        type: Values
+      type: Float
+    MCPMSMFOC_METADATA_MOTOR_FILE_NAME:
+      attributes:
+        id: MCPMSMFOC_METADATA_MOTOR_FILE_NAME
+      children:
+      - children:
+        - attributes:
+            id: pmsm_motor
+            value: ''
+          type: Dynamic
+        - attributes:
+            value: CPAP
+          type: User
+        type: Values
+      type: String
+    MCPMSMFOC_METADATA_MOTOR_MANUFACTURER:
+      attributes:
+        id: MCPMSMFOC_METADATA_MOTOR_MANUFACTURER
+      children:
+      - children:
+        - attributes:
+            id: pmsm_motor
+            value: ''
+          type: Dynamic
+        type: Values
+      type: String
+    MCPMSMFOC_METADATA_MOTOR_NAME_MANUFACTURER:
+      attributes:
+        id: MCPMSMFOC_METADATA_MOTOR_NAME_MANUFACTURER
+      children:
+      - children:
+        - attributes:
+            id: pmsm_motor
+            value: ''
+          type: Dynamic
+        - attributes:
+            value: CPAP
+          type: User
+        type: Values
+      type: String
+    MCPMSMFOC_METADATA_MOTOR_PART_NO:
+      attributes:
+        id: MCPMSMFOC_METADATA_MOTOR_PART_NO
+      children:
+      - children:
+        - attributes:
+            id: pmsm_motor
+            value: ''
+          type: Dynamic
+        type: Values
+      type: String
+    MCPMSMFOC_MOTOR_CONNECTION:
+      attributes:
+        id: MCPMSMFOC_MOTOR_CONNECTION
+      children:
+      - children:
+        - attributes:
+            id: pmsm_motor
+            value: '0'
+          type: Dynamic
+        type: Values
+      type: KeyValueSet
+    MCPMSMFOC_MOTOR_SEL:
+      attributes:
+        id: MCPMSMFOC_MOTOR_SEL
+      children:
+      - children:
+        - attributes:
+            id: pmsm_motor
+            value: Custom
+          type: Dynamic
+        type: Values
+      type: Combo
+    MCPMSMFOC_POLE_PAIRS:
+      attributes:
+        id: MCPMSMFOC_POLE_PAIRS
+      children:
+      - children:
+        - attributes:
+            id: pmsm_motor
+            value: '0.0'
+          type: Dynamic
+        - attributes:
+            value: '1.0'
+          type: User
+        type: Values
+      type: Float
+    MCPMSMFOC_R:
+      attributes:
+        id: MCPMSMFOC_R
+      children:
+      - children:
+        - attributes:
+            id: pmsm_motor
+            value: '0.0'
+          type: Dynamic
+        - attributes:
+            value: '0.64'
+          type: User
+        type: Values
+      type: Float
+    MCPMSMFOC_RATED_SPEED:
+      attributes:
+        id: MCPMSMFOC_RATED_SPEED
+      children:
+      - children:
+        - attributes:
+            id: pmsm_motor
+            value: '0.0'
+          type: Dynamic
+        - attributes:
+            value: '31500.0'
+          type: User
+        type: Values
+      type: Float
+    MCPMSMFOC_RATED_VOLTAGE:
+      attributes:
+        id: MCPMSMFOC_RATED_VOLTAGE
+      children:
+      - children:
+        - attributes:
+            id: pmsm_motor
+            value: '0.0'
+          type: Dynamic
+        - attributes:
+            value: '24.0'
+          type: User
+        type: Values
+      type: Float
+    MCPMSMFOC_ROTOR_INERTIA:
+      attributes:
+        id: MCPMSMFOC_ROTOR_INERTIA
+      children:
+      - children:
+        - attributes:
+            id: pmsm_motor
+            value: '0.0'
+          type: Dynamic
+        - attributes:
+            value: '8.0E-7'
+          type: User
+        type: Values
+      type: Float
+    MCPMSMFOC_VISCOUS_DAMPING:
+      attributes:
+        id: MCPMSMFOC_VISCOUS_DAMPING
+      children:
+      - children:
+        - attributes:
+            id: pmsm_motor
+            value: '0.0'
+          type: Dynamic
+        type: Values
+      type: Float
+  userData: {}

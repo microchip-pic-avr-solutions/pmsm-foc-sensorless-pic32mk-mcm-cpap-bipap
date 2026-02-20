@@ -1,0 +1,867 @@
+configVersion: 1.0.0
+componentName: mcpwm
+coreVersion: 5.8.3
+device: PIC32MK1024MCM100
+library: []
+dependency:
+- dependencyPackage: class com.microchip.mcc.harmony.HarmonyModule
+  name: mcpwm
+  type: module
+  version: ''
+- dependencyPackage: ''
+  name: csp
+  type: package
+  version: v3.25.1
+customDataClassName: com.microchip.utils_mh3.utils.persistence.CustomModuleData
+data:
+  attachments:
+    children:
+    - children:
+      - attributes:
+          id: MCPWM_PWM
+        children:
+        - children:
+          - attributes:
+              id: targetComponentID
+            children:
+            - type: Value
+              value: pmsm_foc
+            type: String
+          - attributes:
+              id: targetAttachmentID
+            children:
+            - type: Value
+              value: pmsmfoc_PWM
+            type: String
+          type: Attributes
+        type: DirectCapability
+      type: Attachments
+    type: mcpwm
+  elementPosition:
+    attributes:
+      id: __ROOTVIEW
+    children:
+    - children:
+      - attributes:
+          id: mcpwm
+          x: '350'
+          y: '80'
+        type: ElementPosition
+      type: ElementPositions
+    type: ComponentGraph
+  symbols:
+    ALTDTR1__ALTDTR:
+      attributes:
+        id: ALTDTR1__ALTDTR
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: '76'
+          type: Dynamic
+        type: Values
+      type: Integer
+    ALTDTR2__ALTDTR:
+      attributes:
+        id: ALTDTR2__ALTDTR
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: '76'
+          type: Dynamic
+        type: Values
+      type: Integer
+    ALTDTR3__ALTDTR:
+      attributes:
+        id: ALTDTR3__ALTDTR
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: '76'
+          type: Dynamic
+        type: Values
+      type: Integer
+    DTR1__DTR:
+      attributes:
+        id: DTR1__DTR
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: '76'
+          type: Dynamic
+        type: Values
+      type: Integer
+    DTR2__DTR:
+      attributes:
+        id: DTR2__DTR
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: '76'
+          type: Dynamic
+        type: Values
+      type: Integer
+    DTR3__DTR:
+      attributes:
+        id: DTR3__DTR
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: '76'
+          type: Dynamic
+        type: Values
+      type: Integer
+    INTR_PWM_FAULT:
+      attributes:
+        id: INTR_PWM_FAULT
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: INT_SOURCE_PWM1
+          type: Dynamic
+        type: Values
+      type: String
+    IOCON1__FLTMOD:
+      attributes:
+        id: IOCON1__FLTMOD
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: '1'
+          type: Dynamic
+        type: Values
+      type: KeyValueSet
+    IOCON1__FLTPOL:
+      attributes:
+        id: IOCON1__FLTPOL
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: '1'
+          type: Dynamic
+        type: Values
+      type: KeyValueSet
+    IOCON1__FLTSRC:
+      attributes:
+        id: IOCON1__FLTSRC
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: '1'
+          type: Dynamic
+        type: Values
+      type: KeyValueSet
+    IOCON2__FLTMOD:
+      attributes:
+        id: IOCON2__FLTMOD
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: '1'
+          type: Dynamic
+        type: Values
+      type: KeyValueSet
+    IOCON2__FLTPOL:
+      attributes:
+        id: IOCON2__FLTPOL
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: '1'
+          type: Dynamic
+        type: Values
+      type: KeyValueSet
+    IOCON2__FLTSRC:
+      attributes:
+        id: IOCON2__FLTSRC
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: '1'
+          type: Dynamic
+        type: Values
+      type: KeyValueSet
+    IOCON3__FLTMOD:
+      attributes:
+        id: IOCON3__FLTMOD
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: '1'
+          type: Dynamic
+        type: Values
+      type: KeyValueSet
+    IOCON3__FLTPOL:
+      attributes:
+        id: IOCON3__FLTPOL
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: '1'
+          type: Dynamic
+        type: Values
+      type: KeyValueSet
+    IOCON3__FLTSRC:
+      attributes:
+        id: IOCON3__FLTSRC
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: '1'
+          type: Dynamic
+        type: Values
+      type: KeyValueSet
+    MCPWM_CHANNEL1:
+      attributes:
+        id: MCPWM_CHANNEL1
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: 'true'
+          type: Dynamic
+        type: Values
+      type: Boolean
+    MCPWM_CHANNEL2:
+      attributes:
+        id: MCPWM_CHANNEL2
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: 'true'
+          type: Dynamic
+        type: Values
+      type: Boolean
+    MCPWM_CHANNEL3:
+      attributes:
+        id: MCPWM_CHANNEL3
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: 'true'
+          type: Dynamic
+        type: Values
+      type: Boolean
+    MCPWM_EVIC1:
+      attributes:
+        id: MCPWM_EVIC1
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: '1'
+          type: Dynamic
+        type: Values
+      type: Integer
+    MCPWM_IOCON1:
+      attributes:
+        id: MCPWM_IOCON1
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: '901120'
+          type: Dynamic
+        type: Values
+      type: Hex
+    MCPWM_IOCON10:
+      attributes:
+        id: MCPWM_IOCON10
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: '245760'
+          type: Dynamic
+        type: Values
+      type: Hex
+    MCPWM_IOCON11:
+      attributes:
+        id: MCPWM_IOCON11
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: '245760'
+          type: Dynamic
+        type: Values
+      type: Hex
+    MCPWM_IOCON12:
+      attributes:
+        id: MCPWM_IOCON12
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: '245760'
+          type: Dynamic
+        type: Values
+      type: Hex
+    MCPWM_IOCON2:
+      attributes:
+        id: MCPWM_IOCON2
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: '901120'
+          type: Dynamic
+        type: Values
+      type: Hex
+    MCPWM_IOCON3:
+      attributes:
+        id: MCPWM_IOCON3
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: '901120'
+          type: Dynamic
+        type: Values
+      type: Hex
+    MCPWM_IOCON4:
+      attributes:
+        id: MCPWM_IOCON4
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: '245760'
+          type: Dynamic
+        type: Values
+      type: Hex
+    MCPWM_IOCON5:
+      attributes:
+        id: MCPWM_IOCON5
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: '245760'
+          type: Dynamic
+        type: Values
+      type: Hex
+    MCPWM_IOCON6:
+      attributes:
+        id: MCPWM_IOCON6
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: '245760'
+          type: Dynamic
+        type: Values
+      type: Hex
+    MCPWM_IOCON7:
+      attributes:
+        id: MCPWM_IOCON7
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: '245760'
+          type: Dynamic
+        type: Values
+      type: Hex
+    MCPWM_IOCON8:
+      attributes:
+        id: MCPWM_IOCON8
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: '245760'
+          type: Dynamic
+        type: Values
+      type: Hex
+    MCPWM_IOCON9:
+      attributes:
+        id: MCPWM_IOCON9
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: '245760'
+          type: Dynamic
+        type: Values
+      type: Hex
+    MCPWM_PERIOD_CH1:
+      attributes:
+        id: MCPWM_PERIOD_CH1
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: '3000'
+          type: Dynamic
+        type: Values
+      type: Integer
+    MCPWM_PERIOD_CH10:
+      attributes:
+        id: MCPWM_PERIOD_CH10
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: '3000'
+          type: Dynamic
+        type: Values
+      type: Integer
+    MCPWM_PERIOD_CH11:
+      attributes:
+        id: MCPWM_PERIOD_CH11
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: '3000'
+          type: Dynamic
+        type: Values
+      type: Integer
+    MCPWM_PERIOD_CH12:
+      attributes:
+        id: MCPWM_PERIOD_CH12
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: '3000'
+          type: Dynamic
+        type: Values
+      type: Integer
+    MCPWM_PERIOD_CH2:
+      attributes:
+        id: MCPWM_PERIOD_CH2
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: '3000'
+          type: Dynamic
+        type: Values
+      type: Integer
+    MCPWM_PERIOD_CH3:
+      attributes:
+        id: MCPWM_PERIOD_CH3
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: '3000'
+          type: Dynamic
+        type: Values
+      type: Integer
+    MCPWM_PERIOD_CH4:
+      attributes:
+        id: MCPWM_PERIOD_CH4
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: '3000'
+          type: Dynamic
+        type: Values
+      type: Integer
+    MCPWM_PERIOD_CH5:
+      attributes:
+        id: MCPWM_PERIOD_CH5
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: '3000'
+          type: Dynamic
+        type: Values
+      type: Integer
+    MCPWM_PERIOD_CH6:
+      attributes:
+        id: MCPWM_PERIOD_CH6
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: '3000'
+          type: Dynamic
+        type: Values
+      type: Integer
+    MCPWM_PERIOD_CH7:
+      attributes:
+        id: MCPWM_PERIOD_CH7
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: '3000'
+          type: Dynamic
+        type: Values
+      type: Integer
+    MCPWM_PERIOD_CH8:
+      attributes:
+        id: MCPWM_PERIOD_CH8
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: '3000'
+          type: Dynamic
+        type: Values
+      type: Integer
+    MCPWM_PERIOD_CH9:
+      attributes:
+        id: MCPWM_PERIOD_CH9
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: '3000'
+          type: Dynamic
+        type: Values
+      type: Integer
+    MCPWM_PRI_FREQ:
+      attributes:
+        id: MCPWM_PRI_FREQ
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: '40000.0'
+          type: Dynamic
+        type: Values
+      type: Float
+    MCPWM_PWMCON1:
+      attributes:
+        id: MCPWM_PWMCON1
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: '8389632'
+          type: Dynamic
+        type: Values
+      type: Hex
+    MCPWM_PWMCON2:
+      attributes:
+        id: MCPWM_PWMCON2
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: '1024'
+          type: Dynamic
+        type: Values
+      type: Hex
+    MCPWM_PWMCON3:
+      attributes:
+        id: MCPWM_PWMCON3
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: '1024'
+          type: Dynamic
+        type: Values
+      type: Hex
+    MCPWM_TRGCON1:
+      attributes:
+        id: MCPWM_TRGCON1
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: '1024'
+          type: Dynamic
+        type: Values
+      type: Hex
+    MCPWM_TRGCON2:
+      attributes:
+        id: MCPWM_TRGCON2
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: '1024'
+          type: Dynamic
+        type: Values
+      type: Hex
+    MCPWM_TRGCON3:
+      attributes:
+        id: MCPWM_TRGCON3
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: '1024'
+          type: Dynamic
+        type: Values
+      type: Hex
+    PTPER__PTPER:
+      attributes:
+        id: PTPER__PTPER
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: '3000'
+          type: Dynamic
+        type: Values
+      type: Integer
+    PWMCON1__ECAM:
+      attributes:
+        id: PWMCON1__ECAM
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: '1'
+          type: Dynamic
+        type: Values
+      type: KeyValueSet
+    PWMCON1__FLTIEN:
+      attributes:
+        id: PWMCON1__FLTIEN
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: 'true'
+          type: Dynamic
+        type: Values
+      type: Boolean
+    PWMCON2__ECAM:
+      attributes:
+        id: PWMCON2__ECAM
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: '1'
+          type: Dynamic
+        type: Values
+      type: KeyValueSet
+    PWMCON3__ECAM:
+      attributes:
+        id: PWMCON3__ECAM
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: '1'
+          type: Dynamic
+        type: Values
+      type: KeyValueSet
+    PWM_CALLBACK_API:
+      attributes:
+        id: PWM_CALLBACK_API
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: MCPWM_CallbackRegister
+          type: Dynamic
+        type: Values
+      type: String
+    PWM_GET_PERIOD_API:
+      attributes:
+        id: PWM_GET_PERIOD_API
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: MCPWM_PrimaryPeriodGet
+          type: Dynamic
+        type: Values
+      type: String
+    PWM_OUTPUT_DISABLE_API:
+      attributes:
+        id: PWM_OUTPUT_DISABLE_API
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: MCPWM_ChannelPinsOwnershipDisable
+          type: Dynamic
+        type: Values
+      type: String
+    PWM_OUTPUT_ENABLE_API:
+      attributes:
+        id: PWM_OUTPUT_ENABLE_API
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: MCPWM_ChannelPinsOwnershipEnable
+          type: Dynamic
+        type: Values
+      type: String
+    PWM_PH_MASK:
+      attributes:
+        id: PWM_PH_MASK
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: '14'
+          type: Dynamic
+        type: Values
+      type: Hex
+    PWM_PH_U:
+      attributes:
+        id: PWM_PH_U
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: MCPWM_CH_1
+          type: Dynamic
+        type: Values
+      type: String
+    PWM_PH_V:
+      attributes:
+        id: PWM_PH_V
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: MCPWM_CH_2
+          type: Dynamic
+        type: Values
+      type: String
+    PWM_PH_W:
+      attributes:
+        id: PWM_PH_W
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: MCPWM_CH_3
+          type: Dynamic
+        type: Values
+      type: String
+    PWM_SET_DUTY_API:
+      attributes:
+        id: PWM_SET_DUTY_API
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: MCPWM_ChannelPrimaryDutySet
+          type: Dynamic
+        type: Values
+      type: String
+    PWM_START_API:
+      attributes:
+        id: PWM_START_API
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: MCPWM_Start
+          type: Dynamic
+        type: Values
+      type: String
+    PWM_STOP_API:
+      attributes:
+        id: PWM_STOP_API
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: MCPWM_Stop
+          type: Dynamic
+        type: Values
+      type: String
+    TRGCON1__TRGSEL:
+      attributes:
+        id: TRGCON1__TRGSEL
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: '1'
+          type: Dynamic
+        type: Values
+      type: KeyValueSet
+    TRGCON2__TRGSEL:
+      attributes:
+        id: TRGCON2__TRGSEL
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: '1'
+          type: Dynamic
+        type: Values
+      type: KeyValueSet
+    TRGCON3__TRGSEL:
+      attributes:
+        id: TRGCON3__TRGSEL
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: '1'
+          type: Dynamic
+        type: Values
+      type: KeyValueSet
+    TRIG1__TRGCMP:
+      attributes:
+        id: TRIG1__TRGCMP
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: '2990'
+          type: Dynamic
+        type: Values
+      type: Integer
+    TRIG2__TRGCMP:
+      attributes:
+        id: TRIG2__TRGCMP
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: '2990'
+          type: Dynamic
+        type: Values
+      type: Integer
+    TRIG3__TRGCMP:
+      attributes:
+        id: TRIG3__TRGCMP
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: '2990'
+          type: Dynamic
+        type: Values
+      type: Integer
+    MCPWM_SEC_FREQ:
+      attributes:
+        id: MCPWM_SEC_FREQ
+      children:
+      - children:
+        - attributes:
+            id: mcpwm
+            value: '60000.0'
+          type: Dynamic
+        type: Values
+      type: Float
+  userData: {}

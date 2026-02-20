@@ -1,0 +1,165 @@
+configVersion: 1.0.0
+coreVersion: 5.8.3
+spaHostVersion: 1.2.0
+device: PIC32MK1024MCM100
+deviceLibrary:
+  className: com.microchip.mcc.harmony.Harmony3Library
+groupModules: []
+modules:
+- BSP_PIC32MK_MCM_DIM_MC_Board
+- X2Cscope
+- adchs
+- core
+- dfp
+- mcpwm
+- pmsm_foc
+- pmsm_motor
+- tmr2
+- uart1
+- uart2
+- uart3
+generatedFileHashHistoryMap:
+- file: ..\src\config\default\QSpin\Current_Calculation\mc_current_calculation.c
+  hash: 5f52f045e2fde847ac48adcdb417568259bf7d0716c5665def2070e274070642
+- file: ..\src\config\default\QSpin\Current_Calculation\mc_current_calculation.h
+  hash: 9d231d23e4c42e2a2edabc38cfd032d7d785e221e60c475128619f1a6e53bd7b
+- file: ..\src\config\default\QSpin\Field_Oriented_Control\mc_field_oriented_control.c
+  hash: 5f876b8ebb0e4b1cfd0872d779fd5753f4acf2639737eda0b6def77b9ab8e561
+- file: ..\src\config\default\QSpin\Field_Oriented_Control\mc_field_oriented_control.h
+  hash: 84763413048fe701109957ca1558a804708359bd7eb281bf0063a2098660db02
+- file: ..\src\config\default\QSpin\Field_Oriented_Control\mc_flux_control.c
+  hash: 8f122683ae3923a73698df524626a64a8748211ce990aae881aa6ebca5d84230
+- file: ..\src\config\default\QSpin\Field_Oriented_Control\mc_flux_control.h
+  hash: 5b13b2dd7bd80ddcb8ef398a864315351c23a46d1c610b20e7b2c7fbb28a4f6b
+- file: ..\src\config\default\QSpin\Field_Oriented_Control\mc_motor.c
+  hash: 005dfc9a868c1bc5ceba081fcf3a7539aa1e53fb24f81b4903ef4b5bb5b6b2e4
+- file: ..\src\config\default\QSpin\Field_Oriented_Control\mc_motor.h
+  hash: aea467560585204b72853c5916b01b61a3dc679e38922ce17dc1a67f1d3a323c
+- file: ..\src\config\default\QSpin\Field_Oriented_Control\mc_open_loop_startup.c
+  hash: 4d92db7c897451548d0ec9a0bd5cf2ae38f1deeeca4dc7af8a4b6731d8143e8e
+- file: ..\src\config\default\QSpin\Field_Oriented_Control\mc_open_loop_startup.h
+  hash: 6d7426b28fc63ffbece92d285b72bce455d25b2a2d441a57120d9a9ca58aef74
+- file: ..\src\config\default\QSpin\Field_Oriented_Control\mc_pi_control.c
+  hash: 00746100c7e4815fa2f6fda7b0ab644d772e76a0577bba0cd4959f0da052b73f
+- file: ..\src\config\default\QSpin\Field_Oriented_Control\mc_pi_control.h
+  hash: 787f0c95bea44849438050c1fa105837881f71eb2e0b2afb9d49a15f0a132e3e
+- file: ..\src\config\default\QSpin\Field_Oriented_Control\mc_pwm.c
+  hash: bb086fe92956833c5b7daa5520ec3243171f4784993d42934da25a57f0bc8fc7
+- file: ..\src\config\default\QSpin\Field_Oriented_Control\mc_pwm.h
+  hash: 0695ab1cad607312346604c22cf459997c75473d0d18dd1f521cb6909d6417ed
+- file: ..\src\config\default\QSpin\Field_Oriented_Control\mc_reference_control.c
+  hash: b80656026351b8726a20ababb5ecd697114a4cc18f9718e2c79b8da056ad6906
+- file: ..\src\config\default\QSpin\Field_Oriented_Control\mc_reference_control.h
+  hash: d884197352ed2fe9122e899a2be62397bf2111006bbdc688317f099fade9df76
+- file: ..\src\config\default\QSpin\Field_Oriented_Control\mc_rotor_position_estimation.c
+  hash: 89a790a1b9c6525cb679f6b3b3f4635be53d6551ed82940570a65f36bdd530b3
+- file: ..\src\config\default\QSpin\Field_Oriented_Control\mc_rotor_position_estimation.h
+  hash: 956bf368a8945c8e9303500966cdd0a714751ecdf26816ef38c91c6b5fed3cae
+- file: ..\src\config\default\QSpin\Field_Oriented_Control\mc_speed_control.c
+  hash: 7129f4214b48c2d7f71a047dbc2d544d423dbdc1c0571a0af180fdb28c3b7965
+- file: ..\src\config\default\QSpin\Field_Oriented_Control\mc_speed_control.h
+  hash: f0b65fcafbe7f83a9415caf6d4705dceeed392d8122b97e5ffae3c28fd4cf300
+- file: ..\src\config\default\QSpin\Field_Oriented_Control\mc_torque_control.c
+  hash: 8c27637985a790dfe29e1223b2639e5a4a617e99531d91f75622f46e9570ffce
+- file: ..\src\config\default\QSpin\Field_Oriented_Control\mc_torque_control.h
+  hash: 087324d1eb6c3685120e7d740ae2a8d6cf2619f6b7cdb0b3c688320ef0f56ae2
+- file: ..\src\config\default\QSpin\Hardware_Abstraction\mc_hardware_abstraction.c
+  hash: abe8f24194cc3a230710c4cbf8de08905994b90c6e1cb738cc95f28573e97877
+- file: ..\src\config\default\QSpin\Hardware_Abstraction\mc_hardware_abstraction.h
+  hash: 290a03db0d8e8d8de5d9fa4017890816bb00420ff1342f6c2a3ac040c756f894
+- file: ..\src\config\default\QSpin\Utilities\mc_utilities.c
+  hash: 62f35ea7ed5c15d0a2dd37ad776228950612cfe5d0d7ee69ab50f616bd6f8010
+- file: ..\src\config\default\QSpin\Utilities\mc_utilities.h
+  hash: facc3d84d6ac01c2c7e9930d045b480bb33154a0d5cfc5af673ee8ff32825835
+- file: ..\src\config\default\QSpin\Voltage_Calculation\mc_voltage_measurement.c
+  hash: 1ef1f93dfd8fd72fd25ae6b77e5cd3f5dd3ab49e5cbd30b2ea5632ae0df4dfed
+- file: ..\src\config\default\QSpin\Voltage_Calculation\mc_voltage_measurement.h
+  hash: 7acba847340ec7f68761a60f5ccd309e3796ea9322e8d51b73ba460d6d8b71d0
+- file: ..\src\config\default\QSpin\mc_application.c
+  hash: 2073052441ef1b1ec89e40fb9c38a8fe93b07fca886ef7276531dd2eb4d47022
+- file: ..\src\config\default\QSpin\mc_application.h
+  hash: 27161f537f1bc6b3a7a485d63573e8a13e2eabc7ccf5ababd3b455d8b75904bd
+- file: ..\src\config\default\QSpin\mc_key_manager.c
+  hash: 895a7bddc15d389a27ee3b3114f44f125e9896fec52885be3220d82d52c73c4e
+- file: ..\src\config\default\QSpin\mc_key_manager.h
+  hash: c0012a1593b8086b8a059fe07e8a6517dff393a6b7aef11d4c3e16f27455054c
+- file: ..\src\config\default\QSpin\mc_types.h
+  hash: 06ed943a03ed58226b0d7905ea201925f5ecb1fd75e22e9c64909bb07034cea1
+- file: ..\src\config\default\X2Cscope\X2Cscope.c
+  hash: c27b73ea52593163c291d6ef2750c4a68681b5a9ca907271a44b273429cd5788
+- file: ..\src\config\default\X2Cscope\X2Cscope.h
+  hash: c46407360741593551bf510dfd310198781ea5151c22332846078026a801b56a
+- file: ..\src\config\default\X2Cscope\X2CscopeComm.c
+  hash: e335b7fac48d36545320cb5422af1c74ab788236f5a25b023db3c9c6f36270be
+- file: ..\src\config\default\X2Cscope\X2CscopeComm.h
+  hash: fe4058d0b1fbfa8c3ed799292a4924cd365628d55656982bb075796f76f714dd
+- file: ..\src\config\default\X2Cscope\libx2cscope2-32mk-elf.a
+  hash: b1486b0267aca73320fc2f9a918799a8ec6026d14ef9ec7a70bb59d453843dc1
+- file: ..\src\config\default\definitions.h
+  hash: cb775c6c0bd1047ecd533c48f33f7b59d72750512d4a4465fe739b2d3fd75997
+- file: ..\src\config\default\device.h
+  hash: 4d4341a6f9628cea0bf73f980b639f7cb81089e55a60ad7e434be2a71e477442
+- file: ..\src\config\default\exceptions.c
+  hash: f86c0007215c9aec1a306a3c58a56acf081f86b412480d0b436ab707a54c7701
+- file: ..\src\config\default\initialization.c
+  hash: bffe96d7802e5558b1bbe1ff34ea2a1b15a0e8b69a837a8210789e5bfc97e006
+- file: ..\src\config\default\interrupts.c
+  hash: 35eae6a5cacb7e577abd0ee2b3a39db12b1b57f085c51e37e512a72fbd9d16f0
+- file: ..\src\config\default\interrupts.h
+  hash: 2befc2ebe349b7e6ef0fcf2e3cfa84cd930606376f26241e7b00c2fd91d921ee
+- file: ..\src\config\default\p32MK1024MCM100.ld
+  hash: fd47bd624612f16402f25f713f60a80f1f31f37401494c32b9599f942f732385
+- file: ..\src\config\default\peripheral\adchs\plib_adchs.c
+  hash: e0e640b8eb3c39b7046dda121ba3654f71fd6ca202390b039c91c9fa75673ac1
+- file: ..\src\config\default\peripheral\adchs\plib_adchs.h
+  hash: f2b12690d16b961f17bb97b98a811a6f87b6c6aeac58cc4c1f01eefebf119c44
+- file: ..\src\config\default\peripheral\adchs\plib_adchs_common.h
+  hash: 18a4bd540fb7f7df00d9f4485be74639f45ee9171b48706454c2bf0fd0f91cd7
+- file: ..\src\config\default\peripheral\clk\plib_clk.c
+  hash: 0366f857f7f24f5aecd42d95b0ea48213dce61831513081bab26451e7525919d
+- file: ..\src\config\default\peripheral\clk\plib_clk.h
+  hash: 35384f2e13e59b7190bf77f6996baf3ea2377ec42df94979a6f793326def5255
+- file: ..\src\config\default\peripheral\dmac\plib_dmac.c
+  hash: d966a90eafac53c6c0e647c20c9739d8a135f18ae8fd0c907b3f3922dcc05b09
+- file: ..\src\config\default\peripheral\dmac\plib_dmac.h
+  hash: 78b9533671371600d12031eb6280ef51c292677cc636c809bb1b16ab772a4f8d
+- file: ..\src\config\default\peripheral\evic\plib_evic.c
+  hash: 777cd5bf3f5717fb1bfdb419e5fa3eb339c8ffe9a99b01e4f2034228f1d5b48d
+- file: ..\src\config\default\peripheral\evic\plib_evic.h
+  hash: ff4214ad35f613cd69e741680116ebd1d21cc4835e71642a0c8485dfb2f04e7e
+- file: ..\src\config\default\peripheral\gpio\plib_gpio.c
+  hash: 8259be928f0354bbf216733a92e8c44e9bdbf09fea1bc64f35385567f9389773
+- file: ..\src\config\default\peripheral\gpio\plib_gpio.h
+  hash: 30f4f05cd45c01087e414e7aa5fff93a993167304be914a5f0b7248b0f622869
+- file: ..\src\config\default\peripheral\mcpwm\plib_mcpwm.c
+  hash: a989edf030fc9fde008217144dd7051751ec85cd08cbfae9671635a123e8b9b0
+- file: ..\src\config\default\peripheral\mcpwm\plib_mcpwm.h
+  hash: 0119fb851908ec33ee05f6e26fd77926627382cc069f7efcc28cd57ed3cbc86c
+- file: ..\src\config\default\peripheral\mcpwm\plib_mcpwm_common.h
+  hash: 6cf89dafd055f8069733a21a79279bfc30669469731fa7ba3485802a34877446
+- file: ..\src\config\default\peripheral\tmr\plib_tmr2.c
+  hash: aaf6f3d8fae52d7f7ddb49b02b2e484f72157f651cc0b850026c43f4d0d40fb9
+- file: ..\src\config\default\peripheral\tmr\plib_tmr2.h
+  hash: fbd4c230d2ebaf516aee9c9754c90f040132f730ca73573e13abfd9d23c419ed
+- file: ..\src\config\default\peripheral\tmr\plib_tmr_common.h
+  hash: fe0f7e886eba99992a90f718b6aa9f2b438b8204094495f72a0d1e83418d3187
+- file: ..\src\config\default\peripheral\uart\plib_uart1.c
+  hash: 1ea918ddbc576384448fc6116beb1fc8edd7708e91e7940d214af8da775e2b61
+- file: ..\src\config\default\peripheral\uart\plib_uart1.h
+  hash: 7a1eb131a20e49ee5e46ba34845ec01b77fdcea9750992bbebccd3dec805b35a
+- file: ..\src\config\default\peripheral\uart\plib_uart2.c
+  hash: 84f6f6a548b16b5de6c1bd39eb73a9c412019fed1584baeb194acd622d805224
+- file: ..\src\config\default\peripheral\uart\plib_uart2.h
+  hash: af76cd7d7d14987f5d6dd27d7ad44f2efa6eb78e4b9c9f69d85d7f47c2971db6
+- file: ..\src\config\default\peripheral\uart\plib_uart3.c
+  hash: 161260c5e06c816949b49cde272d054f92ffdd34777b16373a665e5ec11d97cd
+- file: ..\src\config\default\peripheral\uart\plib_uart3.h
+  hash: 8a79cb7e43b2eef4a7eead3a90cd755ec0626f21bfd5c66bcb2b5602ce46d89d
+- file: ..\src\config\default\peripheral\uart\plib_uart_common.h
+  hash: 70213cd740b3ff9a591d93ad6aac9493335851db084dd862275effacdebf710d
+- file: ..\src\config\default\stdio\xc32_monitor.c
+  hash: 858f8710d4287200a5ee7f3b3ad7c24f505aed9c05c16956ab0ff9f7bb162a6a
+- file: ..\src\config\default\toolchain_specifics.h
+  hash: 0a214e544a2f98562622f8fe4085d2efaf7086d2c8742efcc65b968110e91a16
+- file: ..\src\main.c
+  hash: cbb2c5f45876de0162f1266e6ee1d264c844998ebb9dab20dc9a84006d674898

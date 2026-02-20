@@ -1,0 +1,115 @@
+configVersion: 1.0.0
+componentName: X2Cscope
+coreVersion: 5.8.3
+device: PIC32MK1024MCM100
+library: []
+dependency:
+- dependencyPackage: class com.microchip.mcc.harmony.HarmonyModule
+  name: X2Cscope
+  type: module
+  version: ''
+- dependencyPackage: ''
+  name: x2c
+  type: package
+  version: v1.5.0
+customDataClassName: com.microchip.utils_mh3.utils.persistence.CustomModuleData
+data:
+  attachments:
+    children:
+    - children:
+      - attributes:
+          id: X2CscopeUartDependency
+        children:
+        - children:
+          - attributes:
+              id: targetComponentID
+            children:
+            - type: Value
+              value: uart1
+            type: String
+          - attributes:
+              id: targetAttachmentID
+            children:
+            - type: Value
+              value: UART1_UART
+            type: String
+          type: Attributes
+        type: DirectDependency
+      - attributes:
+          id: X2Cscope_Scope
+        children:
+        - children:
+          - attributes:
+              id: targetComponentID
+            children:
+            - type: Value
+              value: pmsm_foc
+            type: String
+          - attributes:
+              id: targetAttachmentID
+            children:
+            - type: Value
+              value: pmsmfoc_X2CSCOPE
+            type: String
+          type: Attributes
+        type: DirectCapability
+      type: Attachments
+    type: X2Cscope
+  elementPosition:
+    attributes:
+      id: __ROOTVIEW
+    children:
+    - children:
+      - attributes:
+          id: X2Cscope
+          x: '30'
+          y: '140'
+        type: ElementPosition
+      type: ElementPositions
+    type: ComponentGraph
+  symbols:
+    X2C_COMM_INSTANCE:
+      attributes:
+        id: X2C_COMM_INSTANCE
+      children:
+      - children:
+        - attributes:
+            id: X2Cscope
+            value: UART1
+          type: Dynamic
+        type: Values
+      type: Combo
+    X2C_COMM_INSTANCE_OLD:
+      attributes:
+        id: X2C_COMM_INSTANCE_OLD
+      children:
+      - children:
+        - attributes:
+            id: X2Cscope
+            value: UART1
+          type: Dynamic
+        type: Values
+      type: String
+    X2C_SCOPE_PERIPH_USED:
+      attributes:
+        id: X2C_SCOPE_PERIPH_USED
+      children:
+      - children:
+        - attributes:
+            id: X2Cscope
+            value: UART1
+          type: Dynamic
+        type: Values
+      type: String
+    X2C_SCOPE_UART_ID:
+      attributes:
+        id: X2C_SCOPE_UART_ID
+      children:
+      - children:
+        - attributes:
+            id: X2Cscope
+            value: uart1
+          type: Dynamic
+        type: Values
+      type: String
+  userData: {}
